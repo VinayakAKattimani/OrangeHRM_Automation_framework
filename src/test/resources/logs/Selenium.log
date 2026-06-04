@@ -1,0 +1,11 @@
+17:37:00,292 DEBUG Page:66 - Config file Loaded !!!
+17:37:00,293 DEBUG Page:78 - OR file Loaded !!!
+17:37:01,484 DEBUG Page:122 - Chrome Launched!!!
+17:37:08,784 DEBUG Page:202 - Typing in an Element:usernameInput_CSS And Entered this value: Admin
+17:37:08,867 DEBUG Page:202 - Typing in an Element:passwordInput_CSS And Entered this value: admin123
+17:37:08,923 DEBUG Page:190 - Clicking on an Element : submitBtn_CSS
+17:37:08,943 DEBUG cache:45 - Couldn't find template in cache for "Extent.ftl"("en_IN", UTF-8, parsed); will try to load it.
+17:37:08,944 DEBUG cache:45 - TemplateLoader.findTemplateSource("Extent_en_IN.ftl"): Not found
+17:37:08,945 DEBUG cache:45 - TemplateLoader.findTemplateSource("Extent_en.ftl"): Not found
+17:37:08,946 DEBUG cache:45 - TemplateLoader.findTemplateSource("Extent.ftl"): Found
+17:37:08,947 DEBUG cache:45 - Loading template for "Extent.ftl"("en_IN", UTF-8, parsed) from "jar:file:/C:/Users/vinay/.m2/repository/com/relevantcodes/extentreports/2.41.2/extentreports-2.41.2.jar!/com/relevantcodes/extentreports/view/Extent.ftl"

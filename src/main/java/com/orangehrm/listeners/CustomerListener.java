@@ -1,6 +1,7 @@
 package com.orangehrm.listeners;
 
 import com.orangehrm.Base.Page;
+import com.orangehrm.utilities.MailUtility;
 import com.orangehrm.utilities.TestUtilities;
 import com.relevantcodes.extentreports.LogStatus;
 import org.testng.*;
@@ -9,8 +10,11 @@ import java.io.IOException;
 
 public class CustomerListener extends Page implements ITestListener {
 
-    public void onFinish(ITestContext context){
+    public void onFinish(ISuite suite){
+       String subject = "OrangeHRM Automation Execution Report";
+       String body = "Executions Completed\n\n" + "Passed Tests : " + suite.getResults().size();
 
+        MailUtility.sendEmail(subject, body);
     }
 
     public void onStart(ITestContext context){
