@@ -4,10 +4,10 @@
            failures="0"
            errors="0"
            skipped="0"
-           time="0.570">
+           time="0.702">
   <properties />
   
   
-            <testcase name="loginTest" time="0.570" classname="com.orangehrm.testcases.LoginTest" />
+            <testcase name="loginTest" time="0.702" classname="com.orangehrm.testcases.LoginTest" />
       
 </testsuite>
